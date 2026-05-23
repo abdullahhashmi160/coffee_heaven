@@ -1,0 +1,52 @@
+name: coffee_shop_app
+description: A coffee shop mobile app.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  url_launcher: ^6.2.6
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.4
+  cupertino_icons: ^1.0.2
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  google_sign_in: ^6.2.1        # This works perfectly
+  cloud_firestore: ^6.1.1
+  fluttertoast: ^9.0.0
+  provider: ^6.1.5+1
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+flutter_icons:
+  image_path: "assets/app_logo.png"
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: LogoFont
+      fonts:
+        - asset: assets/Motterdam.ttf
+
+
+  assets:
+    - assets/logo.png
+    - assets/onboard1.png
+    - assets/onboard2.png
+    - assets/onboard3.png
+    - assets/item.png
+    - assets/profile.png
+    - assets/google_logo.png
+    - assets/default_profile.png

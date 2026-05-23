@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "388477586936",
+    "project_id": "coffeehavenapp-67ee4",
+    "storage_bucket": "coffeehavenapp-67ee4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388477586936:android:41aae6b0cdbdfb793a1a0d",
+        "android_client_info": {
+          "package_name": "com.example.app_dev_final_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "388477586936-nvaanl91p94af40goe85qkplpq298tja.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-JooR9DRQmcx2yGmdyffNygumqK0G-so"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "388477586936-nvaanl91p94af40goe85qkplpq298tja.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388477586936:android:6243bcdd4d25bae53a1a0d",
+        "android_client_info": {
+          "package_name": "com.example.coffeehaven"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "388477586936-nvaanl91p94af40goe85qkplpq298tja.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-JooR9DRQmcx2yGmdyffNygumqK0G-so"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "388477586936-nvaanl91p94af40goe85qkplpq298tja.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
